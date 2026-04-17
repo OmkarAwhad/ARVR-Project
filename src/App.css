@@ -1,0 +1,137 @@
+.home-page {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(20px, 4vw, 40px);
+  background:
+    radial-gradient(900px 500px at 20% 0%, rgba(82, 183, 136, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 100% 100%, rgba(163, 177, 138, 0.16), transparent 60%),
+    #0d1117;
+  font-family: "Segoe UI", sans-serif;
+  box-sizing: border-box;
+}
+
+.home-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.35));
+  pointer-events: none;
+}
+
+.home-card {
+  position: relative;
+  z-index: 1;
+  width: min(560px, 100%);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(17, 17, 17, 0.72);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  padding: clamp(20px, 3.6vw, 34px);
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.home-logo {
+  font-size: 52px;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.home-header h1 {
+  color: #f1f5f9;
+  font-size: clamp(30px, 5vw, 42px);
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+
+.home-header p {
+  color: #94a3b8;
+  font-size: 1rem;
+  margin-top: 8px;
+}
+
+.home-mood-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.home-mood-title {
+  color: #cbd5e1;
+  text-align: center;
+  font-size: 0.95rem;
+  margin: 0 0 4px;
+}
+
+.home-env-btn {
+  width: 100%;
+  border-radius: 16px;
+  border: 1.5px solid color-mix(in srgb, var(--env-accent) 55%, transparent);
+  background: rgba(255, 255, 255, 0.04);
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.home-env-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--env-accent);
+  background: var(--env-accent-soft);
+}
+
+.home-env-btn:focus-visible {
+  outline: 2px solid var(--env-accent);
+  outline-offset: 2px;
+}
+
+.home-env-emoji {
+  font-size: 26px;
+}
+
+.home-env-mood {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.home-env-name {
+  color: #94a3b8;
+  font-size: 0.82rem;
+  margin-top: 3px;
+}
+
+.home-env-arrow {
+  margin-left: auto;
+  color: var(--env-accent);
+  font-size: 1.25rem;
+}
+
+.home-browse-btn {
+  margin-top: 18px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.02);
+  color: #cbd5e1;
+  border-radius: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.home-browse-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+}
